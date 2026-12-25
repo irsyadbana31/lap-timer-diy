@@ -1,0 +1,27 @@
+{
+  "release": "board-a v6.7b",
+  "date": "2026-12-23",
+  "sha256": {
+    "STATUS.md": "8f936e81c1cdec9f6276e673277ad419bcf024d3f822aa52ad837af4c10d3499",
+    "bom.csv": "d0a1346be9c55f8b6bcfc1461b187c886ccefab4ee5d32d047e5a25d10f9095f",
+    "netlist.asc": "f796cf98d9113e15094c9ed5dd1fc93f450e4ede39c020e43114d8c8208a55bf",
+    "pnp.csv": "b255eb43cc1abaa291fe931306d6306772a9ad86f8241ace402d490a27e6c0d1",
+    "gerber/Drill_NPTH_Through.DRL": "22017ae9bea4e4e121f7cec157a0b529e346f85cd714a9797a1ac4c8a765e4cc",
+    "gerber/Drill_PTH_Through.DRL": "a5e5c1730f880f6f3bc10787d40bbd3ce60628462f0733a742cb8231e52d9e89",
+    "gerber/Drill_PTH_Through_Via.DRL": "a9b0b51e063f1938ad26d2039709d06b0de31b6d0e8771ecb11f78be9025f3c4",
+    "gerber/FlyingProbeTesting.json": "f6f22dab14a1acc266db9402043444fb27e89be658e8590124ddb4d8aace0780",
+    "gerber/Gerber_BoardOutlineLayer.GKO": "06be9962695cc1d56cde77d265c8907e6a590109e3a6fe29e4cb4d6add7dc1d4",
+    "gerber/Gerber_BottomLayer.GBL": "ea64509030d43d5f2435e651f6338e53103db9d8e52c026f108989f43c72c61a",
+    "gerber/Gerber_BottomSilkscreenLayer.GBO": "63c19fc0a53299d13b2c1ad0d13afeaabc83eedd42bc71007b48f02dbb745fd7",
+    "gerber/Gerber_BottomSolderMaskLayer.GBS": "49e7b6b428d56c7fcb90c8af70c1583e26e054e119cedec4c3a3c9db4481c25d",
+    "gerber/Gerber_DocumentLayer.GDL": "1cb40d1d50ba95079d5a88d52672bb947ce1400270f83186a9cbb4b2856390ef",
+    "gerber/Gerber_DrillDrawingLayer.GDD": "29e85bf0d5cb0d6ff892e2ac95b235bd8ed826f21a338b7773ce6c2ffb984f36",
+    "gerber/Gerber_InnerLayer1.G1": "8666378e596900b73bfdb357686ab9bf910e4cfed62ab59c8806bec6e9d1a18a",
+    "gerber/Gerber_InnerLayer2.G2": "ff24ab9fe548453e8f62849f87f2b07f0f792f886c92a020c13af492be392fa2",
+    "gerber/Gerber_TopLayer.GTL": "ac2881283b7d818af63c8488fb735e4777888230a5d465273c13fa12a6a80c8d",
+    "gerber/Gerber_TopPasteMaskLayer.GTP": "79ae55698ffdcc0d22598851f5ce40be41c58475279d163deccb83a76082eb8d",
+    "gerber/Gerber_TopSilkscreenLayer.GTO": "40084b8828b7467ac3b8232b83f229fc809e9a240b26cbff1a27c7cf2e4c1959",
+    "gerber/Gerber_TopSolderMaskLayer.GTS": "e996888be75306e15c620c30e12ced5ea2cd516cceb34da1844fd2e944f4a1c5",
+    "gerber/How-to-order-PCB.txt": "047a8199f8f99f6493edae9d574d11c2e3d28e43ca20abc61c394e829668af28"
+  }
+}

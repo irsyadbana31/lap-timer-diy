@@ -1,0 +1,59 @@
+{
+  "project": "lap-timer-diy",
+  "updated": "2026-12-25",
+  "board_a": {
+    "release": "v6.7b",
+    "status": "release-candidate, not ordered",
+    "outline_mm": [
+      58.0,
+      38.0
+    ],
+    "layers": 4,
+    "stackup": "JLC04161H-7628",
+    "pcba": "Economic, top side",
+    "mcu": {
+      "part": "ESP32-C3-WROOM-02-N4",
+      "lcsc": "C2934560"
+    },
+    "afe": "MCP6022 + LM393, BPF gain 10.6x Q=4.1, tank 470uH // 3.3nF C0G",
+    "usb": {
+      "w_mil": 9.5,
+      "s_mil": 5.5,
+      "skew_mm": 0.0,
+      "zdiff_ohm_model": 88.37
+    },
+    "antenna_keepout": "0% copper, 4 layers; ground setback 6.48-6.51 mm",
+    "dnp_hand_solder": [
+      "L1"
+    ],
+    "bom_rows": 40,
+    "bom_qty": 79,
+    "cpl_rows": 88,
+    "nets": 44,
+    "locked_parts": {
+      "U9": "C2934560",
+      "R18B": "C22980",
+      "R20": "C23248"
+    },
+    "checkout": {
+      "via_covering": "Tented",
+      "confirm_production_file": true,
+      "mask": "green",
+      "rails_mm": 5,
+      "impedance_control": false,
+      "pofv": false
+    }
+  },
+  "board_b": {
+    "release": "v5.5",
+    "status": "POSTPONED by owner 2026-12-21; do not resume until reopened",
+    "outline_mm": [
+      88.0,
+      58.0
+    ],
+    "layers": 4,
+    "mcu": "ESP32-S3-MINI-1",
+    "exciter": "IR2104",
+    "exports": "pending sync from box; not in this repo yet"
+  }
+}
